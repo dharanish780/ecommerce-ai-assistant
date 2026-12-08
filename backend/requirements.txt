@@ -1,8 +1,7 @@
-fastapi
-uvicorn
-PyPDF2
-google-genai
-chromadb
 streamlit
-python-dotenv
-python-multipart
+PyPDF2
+sentence-transformers
+chromadb
+numpy
+google-generativeai
+
